@@ -1,5 +1,6 @@
 # Welcome to the matrix-engine help wiki page
 
+ To use matrix-engine from NPM Services take a look at https://github.com/zlatnaspirala/matrix-engine-starter
 
 
  - If you test engine with https://localhost 
