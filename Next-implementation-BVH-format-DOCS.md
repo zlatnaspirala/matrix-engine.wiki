@@ -1,12 +1,13 @@
+# MORE ABOUT BVH
 
 
+   List of programs who used `bvh` format:
  - https://en.wikipedia.org/wiki/Biovision_Hierarchy
 
+   Source:
  - https://research.cs.wisc.edu/graphics/Courses/cs-838-1999/Jeff/BVH.html
 
-  Serbian Translate :
-
- 
+Serbian Translate :
 
 Format datoteke BVH je prvobitno razvila Biovision, kompanija za usluge snimanja pokreta, kao način da se svojim klijentima obezbede podaci o snimanju pokreta. Naziv BVH je skraćenica za hijerarhijske podatke Biovision. Ovaj format je uglavnom zamenio raniji format koji su razvili, BVA format o kome se govori u sledećem odeljku, kao način da se pored podataka o kretanju obezbede informacije o hijerarhiji skeleta. BVH format je odličan sveobuhvatni format, njegov jedini nedostatak je nedostatak potpune definicije osnovne poze (ovaj format ima samo translacione pomake dečjih segmenata u odnosu na njihov roditelj, nije definisan rotacijski pomak), takođe mu nedostaju eksplicitne informacije kako nacrtati segmente, ali to nema veze sa definicijom kretanja.
 
@@ -14,7 +15,8 @@ Raščlanjivanje datoteke
 
 BVH datoteka ima dva dela, odeljak zaglavlja koji opisuje hijerarhiju i početnu pozu skeleta; i odeljak sa podacima koji sadrži podatke o kretanju. Ispitajte primer BVH datoteke pod nazivom „Ekample1.bvh“. Početak odeljka zaglavlja počinje ključnom rečju „HIJERARHIJA“. Sledeći red počinje ključnom rečju „ROOT“ iza koje sledi ime osnovnog segmenta hijerarhije koju treba definisati. Nakon što je ova hijerarhija opisana, dozvoljeno je definisati drugu hijerarhiju, koja bi takođe bila označena ključnom reči "ROOT". U principu, BVH fajl mnogi sadrže bilo koji broj hijerarhija skeleta. U praksi je broj segmenata ograničen formatom sekcije pokreta, jedan uzorak u vremenu za sve segmente je na jednoj liniji podataka i to će uzrokovati probleme čitaocima koji pretpostavljaju ograničenje veličine reda u datoteci.
 
- ```
+Primer iz teksta:
+```
 HIERARCHY
 ROOT Hips
 {
