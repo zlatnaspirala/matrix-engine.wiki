@@ -2,6 +2,7 @@
 
 ### [How to define `Texture editor` [visual js game engine] in matrix engine for DEV MODE](https://github.com/zlatnaspirala/matrix-engine/wiki/How-to-define-%60Texture-editor%60-%5Bvisual-js-game-engine%5D-in-matrix-engine-for-DEV-MODE)
 
+### [How to define `Texture editor` [visual js game engine] in matrix engine for STAGE MODE](https://github.com/zlatnaspirala/matrix-engine/wiki/How-to-define-%60Texture-editor%60-%5Bvisual-js-game-engine%5D-in-matrix-engine-for-PRODC-MODE)
 
 ### How to use matrix-engine from codepen.io [npm]:
 ```js
