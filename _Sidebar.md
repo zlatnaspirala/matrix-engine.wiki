@@ -1,1 +1,1 @@
-<img src="https://github.com/zlatnaspirala/matrix-engine/blob/master/res/icons/android-icon.png" />
+<img src="https://github.com/zlatnaspirala/matrix-engine/blob/master/public/res/icons/android-icon.png" />
