@@ -1,5 +1,5 @@
 
-## Opengles2.0 
+## Opengles3.0 
 
 
 Source: https://developer.mozilla.org/en-US/docs/Web/API/WebGLRenderingContext/texImage2D
