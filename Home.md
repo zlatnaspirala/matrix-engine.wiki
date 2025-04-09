@@ -3,7 +3,7 @@
 
 ## GlobalAnimation Sequence
 
-#### [How to use `SceneTimeline` in matrix engine for DEV MODE](https://github.com/zlatnaspirala/matrix-engine/wiki/How-to-define-%60Texture-editor%60-%5Bvisual-js-game-engine%5D-in-matrix-engine-for-DEV-MODE)
+#### [How to use `SceneTimeline` in matrix engine for DEV MODE](https://github.com/zlatnaspirala/matrix-engine/wiki/Scene-animation-sequencer)
 
 
 ## Texture Editor [visual-js ver 3]
